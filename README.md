@@ -1,14 +1,31 @@
 # CozyDot Skills
 
-Small, reusable AI skills extracted from real shipping mistakes at [CozyDot Studio](https://cozydot.app/en/).
+Small, reusable AI skills extracted from real mistakes at [CozyDot Studio](https://cozydot.app/en/).
 
 [繁體中文版 README](./README.zh-TW.md) | [Field Notes & Articles (`cozydot.app`)](https://cozydot.app/en/) | [Security Policy](./SECURITY.md) | [MIT License](./LICENSE)
 
-Each folder under `skills/` is a self-contained skill (`SKILL.md`, plus optional zero-dependency helper scripts where needed). Zero API keys, zero cloud servers, and MIT licensed.
+Every skill here works two ways:
+- **For everyday AI users (ChatGPT, Gemini, Claude)**: Open the skill file and copy the plain-language prompt right at the top. No terminal needed.
+- **For developers and agent tools (Antigravity, Claude Code, Cursor, Codex)**: Install cleanly with one command.
+
+Zero API keys, zero cloud servers, and MIT licensed.
+
+## Available Skills
+
+| Skill | Everyday Problem It Solves | Best For | Full Story |
+| :--- | :--- | :--- | :--- |
+| [`handoff-audit`](./skills/handoff-audit/SKILL.md) | Long chats where AI quietly adds guesses into your "decided" list | Trip plans, event proposals, meeting notes, switching AI models | [Keep the Sketch Out of the Chat](https://cozydot.app/articles/en/keep-the-sketch-out-of-the-chat.html) |
+| [`blind-review`](./skills/blind-review/SKILL.md) | Asking the same AI "looks good?" and getting blind praise back | Reports to your boss, resumes, announcements, pre-launch apps | [Two Blank Claudes Caught 5 Launch Bugs](https://cozydot.app/articles/en/two-blank-claudes-caught-5-launch-bugs.html) |
 
 ## How to Use
 
-### Option 1: Install with the Skills CLI (Antigravity, Claude Code, Cursor, Codex)
+### Option 1: Copy & Paste into Web AI (No Setup)
+
+1. Click any skill link in the table above.
+2. Copy the plain-language prompt block inside `SKILL.md` (both English and Traditional Chinese versions are included).
+3. Paste it into **ChatGPT**, **Google Gemini**, or **Claude** (or upload `SKILL.md` to Gemini Skills / Claude Projects / ChatGPT Projects).
+
+### Option 2: Install with the Skills CLI (Antigravity, Claude Code, Cursor, Codex)
 
 ```bash
 npx skills add cozydot-studio/skills
@@ -17,25 +34,8 @@ npx skills add cozydot-studio/skills
 To install a single skill only:
 
 ```bash
-npx skills add cozydot-studio/skills --skill <skill-name>
+npx skills add cozydot-studio/skills --skill blind-review
 ```
-
-### Option 2: Copy `SKILL.md` into Web AI (Gemini, Claude, ChatGPT)
-
-1. Open the skill folder you want under `skills/<skill-name>/`.
-2. Open `SKILL.md` and copy the full text (or download the file).
-3. Paste or upload it into:
-   - **Gemini**: Customize -> Skills -> Create -> Upload
-   - **Claude**: Projects -> Project Instructions
-   - **ChatGPT**: Projects -> Project Instructions
-
-## Skills Directory
-
-Skills are added alongside each published write-up and Threads guide.
-
-| Skill | What It Solves | Full Write-Up | Status |
-| :--- | :--- | :--- | :--- |
-| *(First batch coming soon)* | Blind independent review, monthly rule-file pruning, and script-backed report checks | [cozydot.app/articles/zh/](https://cozydot.app/articles/zh/) | Preparing |
 
 ## Standalone Tools from CozyDot Studio
 

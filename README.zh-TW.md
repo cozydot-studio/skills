@@ -1,41 +1,41 @@
 # CozyDot Skills（繁體中文）
 
-這裡收錄 [CozyDot Studio](https://cozydot.app/) 從實際踩雷經驗拆出來的輕量 AI Skill 與檢核清單。
+這裡收錄 [CozyDot Studio](https://cozydot.app/) 從真實踩雷經驗拆出來的白話 AI 檢核口訣與輕量 Skill。
 
-[English README](./README.md) | [完整實戰與踩雷文章（cozydot.app）](https://cozydot.app/articles/zh/) | [安全說明](./SECURITY.md) | [MIT 授權](./LICENSE)
+[English README](./README.md) | [完整踩雷文章（cozydot.app）](https://cozydot.app/articles/zh/) | [安全說明](./SECURITY.md) | [MIT 授權](./LICENSE)
 
-`skills/` 底下的每個資料夾都是一個獨立可帶走的 Skill（以純文字 `SKILL.md` 為主，必要時附極簡零相依小腳本），完全免 API Key、不架雲端伺服器，採用 MIT 開源授權。
+這裡的每一包 Skill 都設計成兩種用法：
+- **一般 AI 使用者（ChatGPT、Gemini、Claude）**：點進檔案，最上面就是白話複製貼上版，**完全不用開終端機**。
+- **工程師與 Agent 工具（Antigravity、Claude Code、Cursor、Codex）**：支援一行指令安裝。
+
+完全免 API Key、不架雲端伺服器，採用 MIT 開源授權。
+
+## 已收錄 Skill
+
+| Skill | 解決什麼日常踩雷 | 誰最常用得到 | 完整踩雷文章 |
+| :--- | :--- | :--- | :--- |
+| [`handoff-audit`](./skills/handoff-audit/SKILL.md) | 跟 AI 聊太久，它偷幫你做決定、把猜測寫成已同意 | 排自由行行程、寫活動企劃、整理開會紀錄、換 AI 視窗 | [把草圖和對話分開（雙色白板）](https://cozydot.app/articles/zh/keep-the-sketch-out-of-the-chat.html) |
+| [`blind-review`](./skills/blind-review/SKILL.md) | 叫同一個 AI 自查，結果像自己改考卷一樣打包票沒問題 | 寄給主管／客戶的報告、履歷自傳、活動公告、公開前作品 | [兩隻空白 Claude 盲測抓 5 個真 Bug](https://cozydot.app/articles/zh/two-blank-claudes-caught-5-launch-bugs.html) |
 
 ## 使用方式
 
-### 方法一：用指令安裝（Antigravity、Claude Code、Cursor、Codex）
+### 方法一：直接複製貼上（最簡單，免安裝）
+
+1. 點上面表格裡的 Skill 名稱。
+2. 複製裡面最上方的**繁體中文白話指令**。
+3. 直接貼進 **ChatGPT**、**Gemini** 或 **Claude** 使用；常常用到的話，也可以把整份 `SKILL.md` 存進 Gemini Skills 或 Claude / ChatGPT Projects。
+
+### 方法二：用指令一鍵安裝（Antigravity、Claude Code、Cursor、Codex）
 
 ```bash
 npx skills add cozydot-studio/skills
 ```
 
-只裝其中一包 Skill：
+只裝其中一包：
 
 ```bash
-npx skills add cozydot-studio/skills --skill <skill-name>
+npx skills add cozydot-studio/skills --skill blind-review
 ```
-
-### 方法二：直接複製貼進網頁版 AI（Gemini、Claude、ChatGPT）
-
-1. 點進 `skills/<skill-name>/` 資料夾。
-2. 打開裡面的 `SKILL.md`，複製全文或下載檔案。
-3. 貼進你常用的 AI：
-   - **Gemini**：自訂（Customize）→ Skills → 建立並上傳
-   - **Claude**：Projects → 貼進 Project Instructions
-   - **ChatGPT**：Projects → 貼進 Project Instructions
-
-## 收錄清單
-
-會跟著每篇 Threads 知識圖卡與官網實戰文陸續上架：
-
-| Skill | 解決的問題 | 詳細踩雷全文 | 狀態 |
-| :--- | :--- | :--- | :--- |
-| *（第一批整理中）* | 雙空白 AI 盲測審查、規則檔定期瘦身、報表數字決定性驗證等 | [cozydot.app/articles/zh/](https://cozydot.app/articles/zh/) | 準備中 |
 
 ## CozyDot 其他獨立開源工具
 
